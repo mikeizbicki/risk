@@ -95,7 +95,7 @@ While the queue is not empty
     For each territory in the neighbors of current_territory that is not in the visited set
         Make a copy of dictionary[current_territory]
         Push territory onto the copy
-        Set dictionary[territory] = copy + territory
+        Set dictionary[territory] = copy
         Enqueue territory
     Add current_territory to the visited set
 ```
@@ -113,7 +113,7 @@ The `can_fortify` function also uses breadth first search but with two modificat
     ```
     the meaning of `neighbors` is different.
     In `shortest_path`, two territories are neighbors if they are adjacent,
-    but in `can_fortify`, two territories are neighbors is they are adjacent and are owned by the same player.
+    but in `can_fortify`, two territories are neighbors if they are adjacent and are owned by the same player.
 
 ### Depth first search
 
@@ -121,7 +121,7 @@ In this homework, you don't have to implement the depth first search algorithm,
 but notice that depth first search is the same as breadth first search if you replace `s/queue/stack/g`, `s/enqueue/push/g`, `s/dequeue/pop/g`.
 The choice of data structure determine the algorithm!
 
-### Djikstra's algorithm
+### Dijkstra's algorithm
 
 Dijkstra's algorithm finds shortest paths in a graph where the nodes or edges have non-negative weights.
 (The breadth first search algorithm above for shortest path considers all nodes/edges to have weight 1.)
@@ -147,10 +147,10 @@ but is modified to use a priority queue instead of a regular queue:
             Push territory onto the copy
 ++          CALCULATE THE PRIORITY OF THE PATH AS PRIORITY OF CURRENT_TERRITORY + NUMBER OF ARMIES ON TERRITORY
 ++          IF TERRITORY NOT IN THE PRIORITY QUEUE
-                Set dictionary[territory] = copy + territory
-++              Enqueue territory WITH PRIORITY 
-++          ELSE, IF THE NEW PRIORITY IS LESS THEN THE PRIORITY IN THE QUEUE
-                Set dictionary[territory] = copy + territory
+                Set dictionary[territory] = copy
+++              Enqueue territory WITH PRIORITY
+++          ELSE, IF THE NEW PRIORITY IS LESS THAN THE PRIORITY IN THE QUEUE
+                Set dictionary[territory] = copy
 ++              UPDATE THE TERRITORY'S PRIORITY IN THE PRIORITY QUEUE WITH THE NEW PRIORITY
         Add current_territory to the visited set
 ```
@@ -164,6 +164,6 @@ Complete the following tasks:
 
 1. Fork this repo and clone it onto the lambda server
 1. Update the `README.md` file so that the github actions badge points to your repo
-1. Implement the `is_valid_path`, `is_valid_attack_path`, `cost_of_attack_path`, `shortest_path`, `can_reinforce`, `cheapest_attack_path`, and `can_attack` functions.
+1. Implement the `is_valid_path`, `is_valid_attack_path`, `cost_of_attack_path`, `shortest_path`, `can_fortify`, `cheapest_attack_path`, and `can_attack` functions.
 1. Submit the link to your github repo into sakai.
 
