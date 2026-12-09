@@ -1,5 +1,6 @@
 import os
 import random
+import copy
 from collections import namedtuple
 
 import heapdict
