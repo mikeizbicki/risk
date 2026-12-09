@@ -267,7 +267,7 @@ class Board(object):
         Returns:
             bool: True if a valid attack path exists between source and target; else False
         '''
-       return self.cheapest_attack_path(source, target) is not None
+        return self.cheapest_attack_path(source, target) is not None
 
 
     # ======================= #
