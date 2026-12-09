@@ -1,4 +1,4 @@
-# Homework: Graph Algorithms for the Risk Board Game
+# Homework: Graph Algorithms for Risk Board Game
 
 [![](https://github.com/Apfau-614/risk/workflows/tests/badge.svg)](https://github.com/Apfau-614/risk/actions?query=workflow%3Atests)
 
