@@ -1,7 +1,7 @@
 import os
 import random
 import copy
-from collections import namedtuple
+from collections import namedtuple, deque
 
 import heapdict
 import matplotlib.pyplot as plt
