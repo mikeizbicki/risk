@@ -1,6 +1,6 @@
 # Homework: Graph Algorithms for Risk Board Game
 
-[![](https://github.com/Apfau-614/risk/workflows/tests/badge.svg)](https://github.com/Apfau-614/risk/actions?query=workflow%3Atests)
+[![](https://github.com/mikeizbicki/risk/workflows/tests/badge.svg)](https://github.com/mikeizbicki/risk/actions?query=workflow%3Atests)
 
 You will implement several graph algorithms to develop a tool for the game of Risk.
 
@@ -165,5 +165,5 @@ Complete the following tasks:
 1. Fork this repo and clone it onto the lambda server
 1. Update the `README.md` file so that the github actions badge points to your repo
 1. Implement the `is_valid_path`, `is_valid_attack_path`, `cost_of_attack_path`, `shortest_path`, `can_reinforce`, `cheapest_attack_path`, and `can_attack` functions.
-1. Submit the link to your github repo into sakai.
+1. Submit the link to your github repo into Canvas.
 
