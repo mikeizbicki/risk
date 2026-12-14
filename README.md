@@ -1,4 +1,4 @@
-# Homework: Graph Algorithms for the Risk Board Game
+# Homework: Graph Algorithms for Risk Board Game
 
 [![](https://github.com/mikeizbicki/risk/workflows/tests/badge.svg)](https://github.com/mikeizbicki/risk/actions?query=workflow%3Atests)
 
@@ -51,7 +51,7 @@ Enqueue the stack onto the queue
 
 While the queue is not empty
     Dequeue a stack from the queue
-    For each territory on the board 
+    For each territory on the board
         If the territory is adjacent to the top of the stack
             If this territory is the target territory
                 You are done!
@@ -148,7 +148,7 @@ but is modified to use a priority queue instead of a regular queue:
 ++          CALCULATE THE PRIORITY OF THE PATH AS PRIORITY OF CURRENT_TERRITORY + NUMBER OF ARMIES ON TERRITORY
 ++          IF TERRITORY NOT IN THE PRIORITY QUEUE
                 Set dictionary[territory] = copy + territory
-++              Enqueue territory WITH PRIORITY 
+++              Enqueue territory WITH PRIORITY
 ++          ELSE, IF THE NEW PRIORITY IS LESS THEN THE PRIORITY IN THE QUEUE
                 Set dictionary[territory] = copy + territory
 ++              UPDATE THE TERRITORY'S PRIORITY IN THE PRIORITY QUEUE WITH THE NEW PRIORITY
@@ -165,5 +165,5 @@ Complete the following tasks:
 1. Fork this repo and clone it onto the lambda server
 1. Update the `README.md` file so that the github actions badge points to your repo
 1. Implement the `is_valid_path`, `is_valid_attack_path`, `cost_of_attack_path`, `shortest_path`, `can_reinforce`, `cheapest_attack_path`, and `can_attack` functions.
-1. Submit the link to your github repo into sakai.
+1. Submit the link to your github repo into Canvas.
 
